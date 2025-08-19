@@ -22,17 +22,16 @@ padding-top: 50px;
 
 .header {
   text-align: center;
-  padding: 20px 20px;
+  padding: 10px 20px;
    background-color:#f2eee9;
   font-family: 'Shadows Into Light Two', cursive;
-   /* color: #2a7c68;*/
+
 }
 
 
  h2 {
-  
   font-family: 'Shadows Into Light Two', cursive;
-font-size: 40px; 
+font-size: 50px; 
   color: #b34d6d;
   margin-bottom: 10px;
 }
@@ -48,7 +47,7 @@ font-size: 40px;
 
  .days {
   margin-top: 15px;
-  font-size: 50px; 
+  font-size: 40px; 
   font-weight: bold;
   color: #2a7c68;
   font-family: 'Shadows Into Light Two';
@@ -312,6 +311,7 @@ textarea{
   }
 
 }
+
 
 
 
