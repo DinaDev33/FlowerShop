@@ -69,7 +69,7 @@ padding-top: 50px;
   display: flex;
   margin-top: 10px;
   background-color: #57806C;
-  padding: 30px;
+  padding: 10px;
 }
 .item{
   height: 90vh;
@@ -309,6 +309,7 @@ textarea{
   }
 
 }
+
 
 
 
