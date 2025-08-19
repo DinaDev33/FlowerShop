@@ -44,7 +44,7 @@ padding-top: 50px;
 
 .header .days {
   margin-top: 15px;
-  font-size: 1.3rem;
+  font-size: 30px; 
   font-weight: bold;
   color: #2a7c68;
 }
@@ -308,5 +308,6 @@ textarea{
   }
 
 }
+
 
 
