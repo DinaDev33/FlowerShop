@@ -55,7 +55,7 @@ padding-top: 50px;
   content: "🌸";
   display: block;
   font-size: 2rem;
-  margin-top: 20px;
+ /* margin-top: 20px;*/
   animation: bloom 3s infinite ease-in-out;
 }
 
@@ -309,6 +309,7 @@ textarea{
   }
 
 }
+
 
 
 
