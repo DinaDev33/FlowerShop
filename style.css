@@ -22,7 +22,7 @@ padding-top: 50px;
 .header {
   text-align: center;
   padding: 60px 20px;
-  background: #fff;
+   background-color:#f2eee9;
 }
 
 .header h2 {
@@ -305,3 +305,4 @@ textarea{
   }
 
 }
+
