@@ -35,27 +35,32 @@ padding-top: 50px;
 }
 
 .header h3 {
-  font-size: 1.2rem;
   font-weight: 400;
+  font-size: 30px; 
   color: #444;
   margin: 8px 0;
   font-family: 'Shadows Into Light Two', cursive;
 }
 
-.header .days {
-  margin-top: 15px;
+.header {
   font-size: 40px; 
   font-weight: bold;
   color: #2a7c68;
   font-family: 'Shadows Into Light Two', cursive;
 }
-
+ .days {
+  margin-top: 15px;
+  font-size: 50px; 
+  font-weight: bold;
+  color: #2a7c68;
+  font-family: 'Shadows Into Light Two';
+  
+}
 
 .header::after {
   content: "🌸";
   display: block;
   font-size: 2rem;
- /* margin-top: 20px;*/
   animation: bloom 3s infinite ease-in-out;
 }
 
@@ -67,7 +72,6 @@ padding-top: 50px;
  
 .container{
   display: flex;
-  margin-top: 10px;
   background-color: #57806C;
   padding: 10px;
 }
@@ -80,7 +84,7 @@ padding-top: 50px;
   border-radius: 15px;
   background-color: #fff;
   flex: 1;
-  font-family: 'Lora', serif;
+  font-family: 'Shadows Into Light Two';
   font-weight: 300;
   color:#57806C;
 }
@@ -95,8 +99,8 @@ text-align: center;
 }
 
 h5{
-    font-size: 35px; 
-    font-family: 'Shadows Into Light Two', cursive;
+font-size: 35px; 
+font-family: 'Shadows Into Light Two', cursive;
 color:#57806C;
 text-align: center;
 }
@@ -123,7 +127,7 @@ text-align: center;
     flex:3;
   }
 .selected h4{
-  font-family: 'Lora', serif;
+font-family: 'Shadows Into Light Two';
 font-size: 30px;
 transition: all 1s ease-in;
 border-radius: 15px;
@@ -138,11 +142,12 @@ margin-bottom: 5px;
   border-radius: 15px;
   padding: 5px;
   margin-right: 20px;
-  color:#57806C; font-family: 'Lora', serif;
+  color:#57806C; 
+  font-family: 'Shadows Into Light Two';
 
   }
 .selected .price{
-  font-family: 'Lora', serif;
+  font-family: 'Shadows Into Light Two';
   font-size: 30px;
   transition: all 1s ease-in;
   border-radius: 15px;
@@ -309,6 +314,7 @@ textarea{
   }
 
 }
+
 
 
 
