@@ -28,7 +28,7 @@ item.classList.remove ('selected');
 
 
 function openCountdown() {
-  const openDate = new Date("September 30, 2025 00:00");
+  const openDate = new Date("October 30, 2025 00:00");
   const now = new Date();
   const dif = openDate - now; 
 
@@ -53,3 +53,4 @@ clearInterval(timerId);
 openCountdown();
 
  
+
